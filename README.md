@@ -3,6 +3,8 @@
 Extract tables and charts from 10-K filings with detection transformers (DETR), save them as
 JSON and CSV, and ask questions about them with page citations.
 
+**[Open the live dashboard](https://sri-sakthi.github.io/filing-rag/)**
+
 The included example uses Microsoft's 10-K reports for fiscal years 2023, 2024 and 2025.
 
 ![Extracted income statement](docs/tables.png)
@@ -185,6 +187,7 @@ src/filingrag/   detection, table structure, export, search, answers, command li
 scripts/         benchmarks, evaluation, fine-tuning
 eval/            questions with gold figures
 results/         benchmark output
+docs/            static dashboard for GitHub Pages, data written by scripts/build_site.py
 tests/           unit tests
 app.py           Streamlit app
 ```
