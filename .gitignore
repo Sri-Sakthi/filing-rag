@@ -1,0 +1,19 @@
+# Data and models
+data/pdf/
+data/extracted/
+data/index/
+models/
+
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Secrets and system files
+.env
+.DS_Store

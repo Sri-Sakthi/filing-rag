@@ -1,0 +1,440 @@
+[
+ {
+  "category": "revenue",
+  "question": "What was Microsoft's total revenue in fiscal year 2023?",
+  "filings": [
+   2023
+  ],
+  "answer": [
+   "211,915"
+  ],
+  "correct": true,
+  "reply": "Microsoft's total revenue in fiscal year 2023 was $211,915 million [1]."
+ },
+ {
+  "category": "revenue",
+  "question": "What was Microsoft's total revenue in fiscal year 2024?",
+  "filings": [
+   2024
+  ],
+  "answer": [
+   "245,122"
+  ],
+  "correct": true,
+  "reply": "Microsoft's total revenue in fiscal year 2024 was $245,122 million [1]."
+ },
+ {
+  "category": "revenue",
+  "question": "What was Microsoft's total revenue in fiscal year 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "281,724"
+  ],
+  "correct": true,
+  "reply": "Microsoft's total revenue in fiscal year 2025 was $281,724 million [1]."
+ },
+ {
+  "category": "revenue",
+  "question": "How much product revenue did Microsoft report in 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "63,946"
+  ],
+  "correct": true,
+  "reply": "Microsoft reported $63,946 million in product revenue in 2025 [3]."
+ },
+ {
+  "category": "revenue",
+  "question": "How much service and other revenue did Microsoft report in 2024?",
+  "filings": [
+   2024
+  ],
+  "answer": [
+   "180,349"
+  ],
+  "correct": true,
+  "reply": "Microsoft reported $180,349 million in service and other revenue in 2024 [1]."
+ },
+ {
+  "category": "revenue",
+  "question": "What percentage did LinkedIn revenue grow in fiscal year 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "9%"
+  ],
+  "correct": true,
+  "reply": "LinkedIn revenue grew 9% in fiscal year 2025 [1]."
+ },
+ {
+  "category": "revenue",
+  "question": "How much revenue came from Gaming in fiscal year 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "23,455"
+  ],
+  "correct": true,
+  "reply": "$23,455 million [5]."
+ },
+ {
+  "category": "revenue",
+  "question": "How much revenue came from customers in the United States in fiscal year 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "144,546"
+  ],
+  "correct": true,
+  "reply": "$144,546 million [1]."
+ },
+ {
+  "category": "growth",
+  "question": "How did Microsoft's total revenue change from 2023 to 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "211,915",
+   "281,724"
+  ],
+  "correct": true,
+  "reply": "Microsoft's total revenue increased from $211,915 million in 2023 to $281,724 million in 2025 [3]. \n\nTo calculate the percentage change:\n$$\n\\text{Percentage Change} = \\frac{281,724 - 211,915}{211,915} \\times 100 = \\frac{69,809}{211,915} \\times 100 \\approx 33\\%\n$$\n\nThus, Microsoft's total revenue increased by approximately 33% from 2023 to 2025."
+ },
+ {
+  "category": "growth",
+  "question": "Compare Microsoft's net income in 2023, 2024 and 2025.",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "72,361",
+   "88,136",
+   "101,832"
+  ],
+  "correct": true,
+  "reply": "Microsoft's net income in 2023, 2024, and 2025 was $72,361 million, $88,136 million, and $101,832 million, respectively [5]."
+ },
+ {
+  "category": "growth",
+  "question": "How did research and development spending change from fiscal 2023 to fiscal 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "27,195",
+   "32,488"
+  ],
+  "correct": true,
+  "reply": "Research and development spending increased from fiscal 2023 to fiscal 2025.\n\nIn fiscal 2023, research and development expenses were $27,195 million [6]. In fiscal 2025, they were $32,488 million [3]. \n\nThe change from 2023 to 2025 is an increase of $5,293 million. \n\nTo compute the percentage change:  \n($32,488 - $27,195) / $27,195 = $5,293 / $27,195 ≈ 19.46%.\n\nThus, research and development spending increased by approximately 19.5% from fiscal 2023 to fiscal 2025. [3]"
+ },
+ {
+  "category": "growth",
+  "question": "By what percentage did operating income grow in fiscal year 2024?",
+  "filings": [
+   2024
+  ],
+  "answer": [
+   "24%"
+  ],
+  "correct": true,
+  "reply": "Operating income grew by 24% in fiscal year 2024 [2]."
+ },
+ {
+  "category": "growth",
+  "question": "How did capital spending on property and equipment change between 2023 and 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "28,107",
+   "64,551"
+  ],
+  "correct": false,
+  "reply": "Capital spending on property and equipment increased from $13.5 billion in 2023 to $32.1 billion in 2025 [1]. This reflects a growth of $18.6 billion over the two-year period. \n\nNote: The $13.5 billion figure in 2023 is from the \"committed\" amount for construction of new buildings, improvements, and leasehold improvements, primarily related to datacenters [8]. The $32.1 billion figure in 2025 is the committed amount as of June 30, 2025 [1]. These figures represent committed capital expenditures, not annual spending. Therefore, the change in committed capital spending on property and equipment between 2023 and 2025 is $18.6 billion."
+ },
+ {
+  "category": "expenses",
+  "question": "What were research and development expenses in 2024?",
+  "filings": [
+   2024
+  ],
+  "answer": [
+   "29,510"
+  ],
+  "correct": true,
+  "reply": "Research and development expenses in 2024 were $29,510 million [1]."
+ },
+ {
+  "category": "expenses",
+  "question": "What were sales and marketing expenses in fiscal year 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "25,654"
+  ],
+  "correct": true,
+  "reply": "Sales and marketing expenses in fiscal year 2025 were $25,654 million [7]."
+ },
+ {
+  "category": "expenses",
+  "question": "What were general and administrative expenses in fiscal year 2023?",
+  "filings": [
+   2023
+  ],
+  "answer": [
+   "7,575"
+  ],
+  "correct": true,
+  "reply": "$7,575 million [3]."
+ },
+ {
+  "category": "expenses",
+  "question": "What was the total cost of revenue in 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "87,831"
+  ],
+  "correct": true,
+  "reply": "The total cost of revenue in 2025 was $87,831 million [1]."
+ },
+ {
+  "category": "expenses",
+  "question": "How much was the provision for income taxes in fiscal year 2024?",
+  "filings": [
+   2024
+  ],
+  "answer": [
+   "19,651"
+  ],
+  "correct": true,
+  "reply": "The provision for income taxes in fiscal year 2024 was $19,651 million [1]."
+ },
+ {
+  "category": "expenses",
+  "question": "How much stock-based compensation expense did Microsoft record in 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "11,974"
+  ],
+  "correct": true,
+  "reply": "Microsoft recorded $11,974 million in stock-based compensation expense in 2025 [1]."
+ },
+ {
+  "category": "expenses",
+  "question": "What was interest expense in fiscal year 2024?",
+  "filings": [
+   2024
+  ],
+  "answer": [
+   "2,935"
+  ],
+  "correct": true,
+  "reply": "Interest expense in fiscal year 2024 was $2,935 million [2]."
+ },
+ {
+  "category": "profit",
+  "question": "What was Microsoft's net income in fiscal year 2023?",
+  "filings": [
+   2023
+  ],
+  "answer": [
+   "72,361"
+  ],
+  "correct": true,
+  "reply": "Microsoft's net income in fiscal year 2023 was $72,361 million [1]."
+ },
+ {
+  "category": "profit",
+  "question": "What was diluted earnings per share in fiscal year 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "13.64"
+  ],
+  "correct": true,
+  "reply": "Diluted earnings per share in fiscal year 2025 was $13.64 [2]."
+ },
+ {
+  "category": "profit",
+  "question": "What was gross margin in dollars in fiscal year 2024?",
+  "filings": [
+   2024
+  ],
+  "answer": [
+   "171,008"
+  ],
+  "correct": true,
+  "reply": "$171,008 million [1]."
+ },
+ {
+  "category": "profit",
+  "question": "What was operating income in 2023?",
+  "filings": [
+   2023
+  ],
+  "answer": [
+   "88,523"
+  ],
+  "correct": true,
+  "reply": "Operating income in 2023 was $88,523 million [2]."
+ },
+ {
+  "category": "segments",
+  "question": "What was Intelligent Cloud revenue in fiscal year 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "106,265"
+  ],
+  "correct": true,
+  "reply": "Intelligent Cloud revenue in fiscal year 2025 was $106,265 million [4]."
+ },
+ {
+  "category": "segments",
+  "question": "What was the operating income of Productivity and Business Processes in 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "69,773"
+  ],
+  "correct": true,
+  "reply": "The operating income of Productivity and Business Processes in 2025 was $69,773 million [3]."
+ },
+ {
+  "category": "segments",
+  "question": "What was More Personal Computing revenue in fiscal year 2023?",
+  "filings": [
+   2023
+  ],
+  "answer": [
+   "54,734"
+  ],
+  "correct": true,
+  "reply": "$54,734 million [1]."
+ },
+ {
+  "category": "segments",
+  "question": "How fast did Intelligent Cloud revenue grow in fiscal year 2024?",
+  "filings": [
+   2024
+  ],
+  "answer": [
+   "20%"
+  ],
+  "correct": true,
+  "reply": "Intelligent Cloud revenue grew by 20% in fiscal year 2024 [3]."
+ },
+ {
+  "category": "segments",
+  "question": "How did Intelligent Cloud revenue change from 2023 to 2025 on a comparable basis?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "72,944",
+   "106,265"
+  ],
+  "correct": false,
+  "reply": "To determine how Intelligent Cloud revenue changed from 2023 to 2025 on a comparable basis, we need to identify the revenue figures for Intelligent Cloud in both fiscal years 2023 and 2025.\n\nFrom source [4] (Microsoft fiscal year 2023 annual report, page 41):\n- The report states: \"Intelligent Cloud revenue increased driven by Azure and other cloud services.\" However, it does not provide a specific dollar amount or percentage for Intelligent Cloud revenue in fiscal year 2023.\n\nFrom source [7] (Microsoft fiscal year 2025 annual report, page 40):\n- It states: \"Intelligent Cloud Revenue increased $18.8 billion or 21%.\" This is a year-over-year increase from fiscal year 2024 to fiscal year 2025.\n\nWe need the Intelligent Cloud revenue for fiscal year 2023 to compare with 2025. However, source [4] does not provide the actual revenue figure for Intelligent Cloud in fiscal year 2023. Source [6] (fiscal year 2024 annual report) does not include Intelligent Cloud revenue figures either.\n\nTherefore, we cannot determine the Intelligent Cloud revenue in fiscal year 2023 or compute a comparable change from 2023 to 2025 based on the available data.\n\nAnswer: The sources do not provide the Intelligent Cloud revenue for fiscal year 2023, so the change from 2023 to 2025 on a comparable basis cannot be determined. [1] to [8] do not contain the required revenue figure for Intelligent Cloud in fiscal year 2023."
+ },
+ {
+  "category": "balance sheet and cash flow",
+  "question": "How much cash, cash equivalents and short-term investments did Microsoft hold at the end of fiscal 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "94,565"
+  ],
+  "correct": true,
+  "reply": "Microsoft held $94,565 million in cash, cash equivalents, and short-term investments at the end of fiscal 2025 [2]. This amount is equivalent to $94.565 billion."
+ },
+ {
+  "category": "balance sheet and cash flow",
+  "question": "What were total assets as of June 30, 2024?",
+  "filings": [
+   2024
+  ],
+  "answer": [
+   "512,163"
+  ],
+  "correct": true,
+  "reply": "Total assets as of June 30, 2024, were $512,163 million [6]."
+ },
+ {
+  "category": "balance sheet and cash flow",
+  "question": "What was net cash from operations in fiscal year 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "136,162"
+  ],
+  "correct": true,
+  "reply": "Net cash from operations in fiscal year 2025 was $136,162 million [1]."
+ },
+ {
+  "category": "balance sheet and cash flow",
+  "question": "How much did goodwill amount to on June 30, 2024?",
+  "filings": [
+   2024
+  ],
+  "answer": [
+   "119,220"
+  ],
+  "correct": true,
+  "reply": "On June 30, 2024, goodwill amounted to $119,220 million [1]."
+ },
+ {
+  "category": "balance sheet and cash flow",
+  "question": "How much did Microsoft pay in common stock cash dividends in 2023?",
+  "filings": [
+   2023
+  ],
+  "answer": [
+   "19,800"
+  ],
+  "correct": false,
+  "reply": "Microsoft paid $20,226 million in common stock cash dividends in 2023 [3]."
+ },
+ {
+  "category": "text",
+  "question": "How many full-time employees did Microsoft have as of June 30, 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "228,000"
+  ],
+  "correct": true,
+  "reply": "As of June 30, 2025, Microsoft had approximately 228,000 full-time employees [1]."
+ },
+ {
+  "category": "text",
+  "question": "How fast did Azure and other cloud services revenue grow in fiscal year 2025?",
+  "filings": [
+   2025
+  ],
+  "answer": [
+   "34%"
+  ],
+  "correct": true,
+  "reply": "Azure and other cloud services revenue grew 34% in fiscal year 2025 [1]."
+ }
+]

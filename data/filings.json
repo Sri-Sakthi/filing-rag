@@ -1,0 +1,20 @@
+[
+  {
+    "company": "Microsoft",
+    "fiscal_year": 2023,
+    "file": "MSFT_FY2023_10K.pdf",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/MSFT_FY23Q4_10K"
+  },
+  {
+    "company": "Microsoft",
+    "fiscal_year": 2024,
+    "file": "MSFT_FY2024_10K.pdf",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/MSFT_FY24Q4_10K"
+  },
+  {
+    "company": "Microsoft",
+    "fiscal_year": 2025,
+    "file": "MSFT_FY2025_10K.pdf",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/MSFT_FY25q4_10K"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "questions": 36,
+  "k": 8,
+  "retrieval": {
+    "BM25": {
+      "hit@1": 0.222,
+      "hit@3": 0.389,
+      "hit@5": 0.556,
+      "hit@8": 0.639
+    },
+    "Dense": {
+      "hit@1": 0.528,
+      "hit@3": 0.611,
+      "hit@5": 0.694,
+      "hit@8": 0.833
+    },
+    "Hybrid": {
+      "hit@1": 0.472,
+      "hit@3": 0.778,
+      "hit@5": 0.833,
+      "hit@8": 0.861
+    },
+    "Hybrid + year routing": {
+      "hit@1": 0.528,
+      "hit@3": 0.833,
+      "hit@5": 0.889,
+      "hit@8": 0.944
+    }
+  },
+  "model": "qwen3:4b-instruct",
+  "answers": {
+    "accuracy": 0.917,
+    "by_category": {
+      "revenue": "8/8",
+      "growth": "4/5",
+      "expenses": "7/7",
+      "profit": "4/4",
+      "segments": "4/5",
+      "balance sheet and cash flow": "4/5",
+      "text": "2/2"
+    }
+  }
+}

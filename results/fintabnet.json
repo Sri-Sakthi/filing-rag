@@ -1,0 +1,12 @@
+{
+  "dataset": "FinTabNet.c",
+  "split": "test",
+  "tables": 1000,
+  "seed": 0,
+  "refine": true,
+  "grits_con": 0.9889,
+  "grits_top": 0.9915,
+  "exact_tables": 0.852,
+  "number_precision": 0.9643,
+  "number_recall": 0.9619
+}
